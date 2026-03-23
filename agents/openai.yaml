@@ -1,0 +1,4 @@
+name: claude-code
+description: Delegate tasks to Claude Code (Anthropic's agentic CLI) for deep codebase analysis, multi-file refactoring, test generation, and long-running autonomous workflows.
+icon: 🤖
+allow_implicit_invocation: true
